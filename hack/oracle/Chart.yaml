@@ -12,5 +12,5 @@ dependencies:
     version: 11.6.0
     repository: https://giantswarm.github.io/cluster-catalog
   - name: aws-resolver-rules-operator
-    version: 0.31.0
+    version: 0.31.1
     repository: https://giantswarm.github.io/control-plane-catalog
